@@ -43,3 +43,7 @@ ffmpeg -hide_banner -v error -xerror -i clip.mp4 -map 0:v:0 -an -fps_mode passth
 - Se observó cámara lenta trasera de 720p a ~120 fps de **captura**; la cadencia de reproducción de cámara lenta es otra métrica. No se confirmaron 4K30, FHD120, HD240 frontal ni QHD60 HEVC a 60 Mb/s en la cámara original. Inicializar o alimentar el codificador con una prueba no demuestra que el sensor y la app sostengan ese modo.
 - La app original tiene **Más → Alta resolución**. Se obtuvo una imagen de 8160 × 6144 (50.14 MP). Una captura ordinaria observada fue de 4080 × 3072 (12.53 MP). La diferencia de píxeles no es una medida directa de nitidez.
 - Un acceso experimental llegó a abrir la cámara original en QHD incluso sin PC, pero seguía siendo un acceso separado. El candidato de modificación de la app original no quedó instalado ni era una solución validada para conservar un solo icono. Aquí solo se incluye la ruta ADB reproducible; el icono y los recursos de OPPO no se redistribuyen.
+
+### Acceso descargable
+
+`py .\cyberpunk.py camara` (Windows) o `python3 cyberpunk.py camara` (macOS/Linux) ejecuta los mismos comandos de apertura de esta guía, con controles de modelo y compilación. Si ADB no está en PATH, indica su ruta con `--adb` antes de `camara`. No graba ni valida el archivo automáticamente.
