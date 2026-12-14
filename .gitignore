@@ -1,0 +1,16 @@
+*.log
+*.trace
+*.perfetto-trace
+*.mp4
+*.jpg
+*.jpeg
+*.apk
+*.dex
+*.jar
+*.zip
+*.img
+*.md5
+*.keystore
+*.jks
+.env
+local/
